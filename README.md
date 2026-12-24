@@ -45,7 +45,6 @@ turn practical ideas into useful software systems
 $ status
 b.tech cse (data science) | 2023-2027
 ```
-
 ## System Map
 
 <table>
@@ -53,52 +52,48 @@ b.tech cse (data science) | 2023-2027
 <td width="33%" valign="top">
 
 ### 01 / INTELLIGENCE
+Make software intelligent.
 
-*Make software intelligent.*
-
-- 🐍 Python
-- 🧠 Machine Learning
-- 🔥 Deep Learning
-- 👁️ Computer Vision
-- 📊 Pandas
-- 🔢 NumPy
-- 🤖 TensorFlow
-- 🎯 Scikit-learn
+🐍 Python<br/>
+🧠 Machine Learning<br/>
+🔥 Deep Learning<br/>
+👁️ Computer Vision<br/>
+📊 Pandas<br/>
+🔢 NumPy<br/>
+🤖 TensorFlow<br/>
+🎯 Scikit-learn
 
 </td>
 <td width="33%" valign="top">
 
 ### 02 / PRODUCT
+Make intelligence usable.
 
-*Make intelligence usable.*
-
-- ⚡ C++
-- ☕ Java (Basic)
-- ⚛️ React
-- 🌐 HTML / CSS / JS
-- 🟢 Node.js
-- 🚀 Express.js
-- 🔗 REST APIs
-- 🖥️ Streamlit
+⚡ C++<br/>
+☕ Java (Basic)<br/>
+⚛️ React<br/>
+🌐 HTML / CSS / JS<br/>
+🟢 Node.js<br/>
+🚀 Express.js<br/>
+🔗 REST APIs<br/>
+🖥️ Streamlit
 
 </td>
 <td width="33%" valign="top">
 
 ### 03 / DATA
+Make systems dependable.
 
-*Make systems dependable.*
-
-- 🍃 MongoDB
-- 🐬 MySQL
-- ☁️ Supabase
-- 🔧 Git
-- 🐙 GitHub
-- 📓 Google Colab
-- 💻 VS Code
+🗄️ SQL / MySQL<br/>
+🍃 MongoDB<br/>
+📈 Data Visualization<br/>
+🧹 Data Preprocessing<br/>
+⚙️ Git & GitHub
 
 </td>
 </tr>
 </table>
+
 
 ---
 
@@ -108,7 +103,7 @@ b.tech cse (data science) | 2023-2027
 <tr>
 <td width="50%" valign="top">
 
-### 01 / Apna Krishi Vision
+### 01 / Crop Rice Leaf Disease Detection
 
 AI-powered rice leaf disease detection using deep learning.
 
@@ -117,7 +112,7 @@ AI-powered rice leaf disease detection using deep learning.
 </td>
 <td width="50%" valign="top">
 
-### 02 / AI Attendance System
+### 02 / Classroom - Face Recognition based AI Powered Attendance System 
 
 Face recognition-based attendance management system.
 
@@ -144,6 +139,13 @@ Trading dashboard interface.
 **Stack:** React · JavaScript · CSS
 
 </td>
+
+###  Rupesh_Portfolio
+Personal developer portfolio showcasing AI/ML projects, full-stack builds, and technical skills.
+
+
+
+**Stack:** React · JavaScript · CSS
 </tr>
 </table>
 
@@ -183,9 +185,8 @@ Trading dashboard interface.
 
 <div align="center">
 
-### BUILD / LEARN / IMPROVE
 
-*Engineering is not just writing code. It's solving problems.*
+Research is the input.Engineering is the multiplier
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:67B99A,50:176B60,100:102D2B&height=100&section=footer"/>
 
