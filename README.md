@@ -149,41 +149,35 @@ Trading dashboard interface.
 
 ---
 
-## Engineering Activity
+## Now In The Lab
 
-<div align="center">
+| | | |
+| :--- | :--- | :--- |
+| `▸ AI engineering` | `▸ ML / DL systems` | `▸ Computer vision` |
+| `▸ Streamlit + APIs` | `▸ Full-stack apps` | `▸ Data pipelines` |
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=code_with_rupesh&show_icons=true&theme=transparent&hide_border=true&title_color=39BDF8&icon_color=39BDF8&text_color=C9D1D9"/>
+## Credentials
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code_with_rupesh&layout=compact&theme=transparent&hide_border=true&title_color=39BDF8&text_color=C9D1D9"/>
+<p align="left">
+  <img src="https://img.shields.io/badge/B.TECH_CSE_(DS)-102D2B?style=flat-square" alt="B.Tech CSE DS"/>
+  <img src="https://img.shields.io/badge/GOVERNMENT_ENGINEERING_COLLEGE,_MUNGER-176B60?style=flat-square" alt="GEC Munger"/>
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/COHORT-2023--2027-102D2B?style=flat-square" alt="Cohort"/>
+  <img src="https://img.shields.io/badge/GATE_CSE-TARGET_2027-2E7D32?style=flat-square" alt="GATE CSE"/>
+  <img src="https://img.shields.io/badge/FOCUS-APPLIED_AI-176B60?style=flat-square" alt="Applied AI"/>
+</p>
 
-<br/>
+## Stats
 
-<img width="75%" src="https://streak-stats.demolab.com?user=code_with_rupesh&theme=transparent&hide_border=true&ring=39BDF8&fire=00C896&currStreakLabel=39BDF8"/>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=code-with-rupesh7051&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=code-with-rupesh7051&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
 
-</div>
-
----
-
-## Current Operations
-
-```yaml
-currently_learning:
-  - Advanced DSA with C++
-  - Machine Learning & Deep Learning
-  - Full Stack Development
-
-currently_focusing:
-  - GATE CSE 2027
-  - Software Engineering
-  - Real-world AI projects
-
-education:
-  degree: B.Tech
-  branch: Computer Science & Data Science
-  college: Government Engineering College, Munger
-  graduation: 2027
-```
+<p align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-with-rupesh7051&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+</p>
 
 ---
 
