@@ -6,10 +6,18 @@
 
 <br/>
 
-<a href="https://github.com/code_with_rupesh">GITHUB</a> &nbsp; • &nbsp;
-<a href="YOUR_LINKEDIN_URL">LINKEDIN</a> &nbsp; • &nbsp;
-<a href="mailto:YOUR_EMAIL">EMAIL</a> &nbsp; • &nbsp;
-<a href="YOUR_LEETCODE_URL">LEETCODE</a>
+<a href="https://github.com/code-with-rupesh7051" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-102D2B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="YOUR_LINKEDIN_URL" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-176B60?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://img.shields.io/badge/Email-176B60?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="YOUR_LEETCODE_URL" target="_blank">
+  <img src="https://img.shields.io/badge/LeetCode-102D2B?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/>
+</a>
 
 <br/><br/>
 
