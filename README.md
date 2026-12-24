@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:102D2B,50:176B60,100:67B99A&text=RUPESH%20KUMAR&fontSize=48&fontColor=FFFFFF&fontAlign=8&fontAlignY=42&desc=PROFILE%20%2F%20CSE%20%2F%20DATA%20SCIENCE&descAlign=8&descAlignY=65&descSize=13&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:102D2B,50:176B60,100:67B99A&text=RUPESH%20KUMAR&fontSize=48&fontColor=FFFFFF&fontAlign=50&fontAlignY=42&desc=PROFILE%20%2F%20CSE%20%2F%20DATA%20SCIENCE&descAlign=50&descAlignY=65&descSize=13&animation=fadeIn"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=39BDF8&center=true&vCenter=true&width=700&lines=code+is+the+input%2C+engineering+is+the+output;Building+intelligent+software+systems;Learning+AI+%2F+ML+%7C+Web+Development;Turning+ideas+into+working+solutions"/>
 
