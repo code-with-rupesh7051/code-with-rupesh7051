@@ -28,7 +28,7 @@
 
 <div align="center">
 
-| ENTITY | BUILDING | BRIDGE | MODE |
+| IDENTITY | BUILDING | BRIDGE | MODE |
 |:---:|:---:|:---:|:---:|
 | CSE (DS) Student | Intelligent Systems | AI + Software | Learning + Engineering |
 
