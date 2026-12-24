@@ -1,135 +1,190 @@
 <div align="center">
 
-# 👋 Hi, I'm Rupesh Kumar
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:102D2B,50:176B60,100:67B99A&text=RUPESH%20KUMAR&fontSize=48&fontColor=FFFFFF&fontAlign=8&fontAlignY=42&desc=PROFILE%20%2F%20CSE%20%2F%20DATA%20SCIENCE&descAlign=8&descAlignY=65&descSize=13&animation=fadeIn"/>
 
-### AI/ML Enthusiast | Software Developer | CSE (Data Science)
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=00E5A8&center=true&vCenter=true&width=650&lines=Computer+Science+Student;AI+%26+Machine+Learning+Enthusiast;MERN+Stack+Developer;C%2B%2B+DSA+Problem+Solver;Building+Projects+That+Matter" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=39BDF8&center=true&vCenter=true&width=700&lines=code+is+the+input%2C+engineering+is+the+output;Building+intelligent+software+systems;Learning+AI+%2F+ML+%7C+Web+Development;Turning+ideas+into+working+solutions"/>
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/code_with_rupesh?style=for-the-badge&color=00C896)](https://github.com/code_with_rupesh)
-[![Profile Views](https://komarev.com/ghpvc/?username=code_with_rupesh&style=for-the-badge&color=00C896)](https://github.com/code_with_rupesh)
+<a href="https://github.com/code_with_rupesh">GITHUB</a> &nbsp; • &nbsp;
+<a href="YOUR_LINKEDIN_URL">LINKEDIN</a> &nbsp; • &nbsp;
+<a href="mailto:YOUR_EMAIL">EMAIL</a> &nbsp; • &nbsp;
+<a href="YOUR_LEETCODE_URL">LEETCODE</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=code_with_rupesh&style=for-the-badge&color=39BDF8&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<div align="center">
 
-- 🎓 B.Tech CSE (Data Science) Student at Government Engineering College, Munger.
-- 💻 Passionate about Software Development, AI & Machine Learning.
-- 🧠 Strong interest in Data Structures & Algorithms using C++.
-- 🌱 Exploring Machine Learning, Deep Learning and Full Stack Development.
-- 🚀 Building real-world projects using modern technologies.
-- 🎯 Focused on improving problem-solving and engineering skills.
+| ENTITY | BUILDING | BRIDGE | MODE |
+|:---:|:---:|:---:|:---:|
+| CSE (DS) Student | Intelligent Systems | AI + Software | Learning + Engineering |
+
+</div>
+
+```text
+$ whoami
+rupesh / software developer
+
+$ mission
+turn practical ideas into useful software systems
+
+$ status
+b.tech cse (data science) | 2023-2027
+```
+
+## System Map
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 01 / INTELLIGENCE
+
+*Make software intelligent.*
+
+- 🐍 Python
+- 🧠 Machine Learning
+- 🔥 Deep Learning
+- 👁️ Computer Vision
+- 📊 Pandas
+- 🔢 NumPy
+- 🤖 TensorFlow
+- 🎯 Scikit-learn
+
+</td>
+<td width="33%" valign="top">
+
+### 02 / PRODUCT
+
+*Make intelligence usable.*
+
+- ⚡ C++
+- ☕ Java (Basic)
+- ⚛️ React
+- 🌐 HTML / CSS / JS
+- 🟢 Node.js
+- 🚀 Express.js
+- 🔗 REST APIs
+- 🖥️ Streamlit
+
+</td>
+<td width="33%" valign="top">
+
+### 03 / DATA
+
+*Make systems dependable.*
+
+- 🍃 MongoDB
+- 🐬 MySQL
+- ☁️ Supabase
+- 🔧 Git
+- 🐙 GitHub
+- 📓 Google Colab
+- 💻 VS Code
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ⚙️ System Map | Tech Stack
+## Selected Builds
 
-### 💻 Programming Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🤖 AI / Machine Learning
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+### 01 / Apna Krishi Vision
 
-### 🌐 Web Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+AI-powered rice leaf disease detection using deep learning.
 
-### 🗄️ Database & Tools
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+**Stack:** Python · TensorFlow · MobileNetV2 · Streamlit
 
----
+</td>
+<td width="50%" valign="top">
 
-## 🚀 Selected Builds
+### 02 / AI Attendance System
 
-### 01. 🌾 Apna Krishi Vision
-AI-powered crop disease detection system using Deep Learning and MobileNetV2.
-
-**Tech:** Python | TensorFlow | Streamlit | CNN
-
-### 02. 🏫 AI-Powered Attendance System
 Face recognition-based attendance management system.
 
-**Tech:** Python | OpenCV | Streamlit | Supabase
+**Stack:** Python · OpenCV · Streamlit · Supabase
 
-### 03. 🏠 Airbnb Clone
-Full-stack web application with property listing and database integration.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Tech:** React | Node.js | Express | MongoDB
+### 03 / Airbnb Clone
 
-### 04. 📊 Zerodha Clone
-Trading dashboard interface inspired by Zerodha.
+Full-stack property listing application.
 
-**Tech:** React | JavaScript | CSS
+**Stack:** React · Node.js · Express · MongoDB
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / Zerodha Clone
+
+Trading dashboard interface.
+
+**Stack:** React · JavaScript · CSS
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Analytics
+## Engineering Activity
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=code_with_rupesh&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=code_with_rupesh&show_icons=true&theme=transparent&hide_border=true&title_color=39BDF8&icon_color=39BDF8&text_color=C9D1D9"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code_with_rupesh&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code_with_rupesh&layout=compact&theme=transparent&hide_border=true&title_color=39BDF8&text_color=C9D1D9"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=code_with_rupesh&theme=tokyonight&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=code_with_rupesh&theme=transparent&hide_border=true&ring=39BDF8&fire=00C896&currStreakLabel=39BDF8"/>
 
 </div>
 
 ---
 
-## 🧩 Problem Solving
+## Current Operations
 
-- 💡 Practicing Data Structures & Algorithms in C++.
-- 🔥 Solving problems on LeetCode.
-- 📈 Continuously improving problem-solving skills.
+```yaml
+currently_learning:
+  - Advanced DSA with C++
+  - Machine Learning & Deep Learning
+  - Full Stack Development
 
----
+currently_focusing:
+  - GATE CSE 2027
+  - Software Engineering
+  - Real-world AI projects
 
-## 🎯 Current Focus
-
-- Advanced Data Structures & Algorithms
-- Machine Learning & Deep Learning
-- Full Stack Development
-- GATE CSE Preparation
-- Building Industry-Level Projects
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/code_with_rupesh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](YOUR_LEETCODE_URL)
-
-</div>
+education:
+  degree: B.Tech
+  branch: Computer Science & Data Science
+  college: Government Engineering College, Munger
+  graduation: 2027
+```
 
 ---
 
 <div align="center">
 
-### 💻 "Code. Learn. Build. Repeat."
+### BUILD / LEARN / IMPROVE
 
-⭐ Thanks for visiting my profile!
+*Engineering is not just writing code. It's solving problems.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:67B99A,50:176B60,100:102D2B&height=100&section=footer"/>
 
 </div>
